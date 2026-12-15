@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stone-Paper-Scessior</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <section id="homepage" class="card">
+        <!-- <div class="logo">
+                <img src="rock.png"  alt="Rock">
+                <img src="papper.png" alt="Papper">
+                <img src="scessiors.png" alt="Scissors">
+            </div> -->
+        <h1 class="heading">Rock Paper & Scissors ✊✋✌️</h1>
+        <p class="para">
+          Hello Let play the stone paper and the scissors game with computer.
+        </p>
+        <button type="submit" id="home">gamepage</button>
+      </section>
+
+      <section id="gamepage" class="card hide">
+        <h1 class="heading">
+          -------------- Rack Paper Scissors --------------
+        </h1>
+        <h2>Choose your move</h2>
+        <div class="logo">
+            <h1 style="margin-top: 10px; color: #54789c;">Raund: 1</h1>
+          <div class="icon" style="margin-top: 20px">
+            <img
+              class="rock"
+              src="rock.png"
+              alt="Rock"
+              style="border: 2px solid rgb(65, 95, 129)"
+            />
+            <img
+              class="paper"
+              src="paper.png"
+              alt="Papper"
+              style="border: 2px solid rgb(65, 95, 129)"
+            />
+            <img
+              class="scissors"
+              src="scessiors.png"
+              alt="Scissors"
+              style="border: 2px solid rgb(65, 95, 129)"
+            />
+          </div>
+          <div>
+            <button type="submit" id="rock" style="margin-left: 70px">
+              Rock
+            </button>
+            <button type="submit" id="paper" style="margin-left: 110px">
+              Paper
+            </button>
+            <button type="submit" id="scissors" style="margin-left: 95px">
+              Scissors
+            </button>
+          </div>
+        </div>
+        <button type="submit" id="game" style="margin-left:30px;">result page...</button>
+        <button type="submit" id="nextround" style="margin-left: 260px;">Next Round</button>
+      </section>
+
+      <section id="resultpage" class="card hide">
+        <button type="submit" id="result">home page...</button>
+      </section>
+    </div>
+    <script src="script.js" defer></script>
+  </body>
+</html>
