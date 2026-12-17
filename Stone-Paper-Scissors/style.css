@@ -82,9 +82,10 @@ img {
     margin-top: 20px;
     margin-bottom: 20px;
 }
-#result{
+.text{
   text-align: center;
-  /* font-family: 'Courier New', Courier, monospace; */
+  font-family: 'Courier New', Courier, monospace;
   font: bold;
   font-size: 25px;
+  color: #54789c;
 }
