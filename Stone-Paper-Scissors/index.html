@@ -18,7 +18,7 @@
         <p class="para">
           Hello Let play the stone paper and the scissors game with computer.
         </p>
-        <button type="submit" id="home">gamepage</button>
+        <button type="submit" id="home">Let's Play</button>
       </section>
 
       <section id="gamepage" class="card hide">
@@ -27,7 +27,9 @@
         </h1>
         <h2>Choose your move</h2>
         <div class="logo">
-            <h1 style="margin-top: 10px; color: #54789c;" id="roundno">Raund: 1</h1>
+          <h1 style="margin-top: 10px; color: #54789c" id="roundno">
+            Raund: 1
+          </h1>
           <div class="icon" style="margin-top: 20px">
             <img
               class="rock"
@@ -60,13 +62,73 @@
             </button>
           </div>
         </div>
-        <pre id="result"></pre>
-        <button type="submit" id="game" style="margin-left:30px;">result page...</button>
-        <button type="submit" id="nextround" style="margin-left: 260px;">Next Round</button>
+        <pre id="choices" class="text"></pre>
+        <pre
+          id="result"
+          class="text"
+          style="
+            margin-top: 10px;
+            color: black;
+            font-family:
+              Arial Black,
+              sans-serif;
+          "
+        ></pre>
+        <button type="submit" id="game" style="margin-left: 30px">Final Result</button>
+        <button type="submit" id="nextround" style="margin-left: 260px">
+          Next Round
+        </button>
       </section>
 
       <section id="resultpage" class="card hide">
-        <button type="submit" id="result">home page...</button>
+        <h1>---------- Final Result ----------</h1>
+        <h2 id="finalresult"></h2>
+        <pre
+          id="finalroundcon"
+          class="text"
+          style="
+            font-family:
+              Arial Black,
+              sans-serif;
+          "
+        ></pre>
+        <pre
+          id="total"
+          class="text"
+          style="
+            font-family:
+              Arial Black,
+              sans-serif;
+          "
+        ></pre>
+        <pre
+          id="player"
+          class="text"
+          style="
+            font-family:
+              Arial Black,
+              sans-serif;
+          "
+        ></pre>
+        <pre
+          id="computer"
+          class="text"
+          style="
+            font-family:
+              Arial Black,
+              sans-serif;
+          "
+        ></pre>
+        <pre
+          id="drawround"
+          class="text"
+          style="
+            font-family:
+              Arial Black,
+              sans-serif;
+          "
+        ></pre>
+        <button type="submit" id="replay">--Replay--</button>
       </section>
     </div>
     <script src="script.js" defer></script>
